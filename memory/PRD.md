@@ -34,6 +34,7 @@ Build a modern, professional, premium B2B import-export company website for **Ar
    - B2B inquiry form
 2. **About Us (`/about`)**:
    - Company origin & export focus in Ahmedabad, Gujarat
+   - "Who We Are" leadership section with real photos of Ayushi Soni and Deep Soni at the container yard, each with a WhatsApp chat shortcut
    - IEC and MSME credentials display
    - 6 core export disciplines
 3. **Products Catalogue (`/products`)**:

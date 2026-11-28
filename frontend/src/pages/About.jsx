@@ -5,6 +5,7 @@ import {
   ClipboardList,
   FileCheck2,
   Globe2,
+  MessageCircle,
   MessagesSquare,
   PackageCheck,
   Search,
@@ -12,7 +13,7 @@ import {
 import Seo from "@/components/Seo";
 import PageHero from "@/components/PageHero";
 import { Eyebrow, Reveal } from "@/components/Reveal";
-import { IMAGES, SITE } from "@/data/site";
+import { IMAGES, SITE, TEAM } from "@/data/site";
 
 const FOCUS = [
   { icon: Search, title: "Professional Sourcing", text: "Products sourced through trusted supply partners, matched to buyer requirements." },
@@ -108,7 +109,60 @@ export default function About() {
         </div>
       </section>
 
-      <section className="bg-[#F8FAFC] py-24" data-testid="about-focus-section">
+      <section id="team" className="bg-[#F8FAFC] py-24" data-testid="team-section">
+        <div className="mx-auto max-w-7xl px-5 lg:px-8">
+          <Reveal>
+            <Eyebrow>Who We Are</Eyebrow>
+            <h2 className="mt-4 max-w-xl font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl lg:text-4xl">
+              Meet the people behind Arnava Exim.
+            </h2>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600">
+              The team that answers your inquiries, coordinates your shipments
+              and stands behind every specification — pictured here at the
+              container yard during an export dispatch.
+            </p>
+          </Reveal>
+          <div className="mt-12 grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-2">
+            {TEAM.map((m, i) => (
+              <Reveal key={m.name} delay={i * 0.08}>
+                <div
+                  data-testid={`team-card-${m.name.toLowerCase().replace(/[^a-z]+/g, "-")}`}
+                  className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-navy/10"
+                >
+                  <div className="aspect-[4/5] overflow-hidden bg-slate-100">
+                    <img
+                      src={m.photo}
+                      alt={`${m.name} — ${m.role}`}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex items-center justify-between p-5">
+                    <div>
+                      <h3 className="font-display text-lg font-bold text-navy">{m.name}</h3>
+                      <p className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.22em] text-emerald-600">
+                        {m.role}
+                      </p>
+                    </div>
+                    <a
+                      href={m.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-testid={`team-whatsapp-${m.name.toLowerCase().replace(/[^a-z]+/g, "-")}`}
+                      aria-label={`Chat with ${m.name} on WhatsApp`}
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-500 text-white transition-transform duration-300 hover:scale-110"
+                    >
+                      <MessageCircle className="h-4 w-4" />
+                    </a>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-24" data-testid="about-focus-section">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <Reveal>
             <Eyebrow>What We Focus On</Eyebrow>

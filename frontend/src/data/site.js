@@ -15,6 +15,21 @@ export const SITE = {
   whatsappLink: "https://wa.me/918780551268",
 };
 
+export const TEAM = [
+  {
+    name: "Ayushi Soni",
+    role: "Leadership · Arnava Exim",
+    photo: "https://customer-assets-0z36b82j.emergentagent.net/job_arnava-preview/artifacts/e4a355e7b172585f_IMG_3470%202.webp",
+    whatsapp: "https://wa.me/918780551268",
+  },
+  {
+    name: "Deep Soni",
+    role: "Leadership · Arnava Exim",
+    photo: "https://customer-assets-0z36b82j.emergentagent.net/job_arnava-preview/artifacts/f284eeb55fd3fe5a_IMG_3458.webp",
+    whatsapp: "https://wa.me/919427516579",
+  },
+];
+
 export const IMAGES = {
   hero: "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxjb250YWluZXIlMjBjYXJnbyUyMHNoaXAlMjBwb3J0JTIwaW50ZXJuYXRpb25hbCUyMGV4cG9ydCUyMHNoaXBwaW5nfGVufDB8fHx8MTc5MDg3ODA0MXww&ixlib=rb-4.1.0&q=85",
   port: "https://images.unsplash.com/photo-1670121180530-cfcba4438038?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxjb250YWluZXIlMjBjYXJnbyUyMHNoaXAlMjBwb3J0JTIwaW50ZXJuYXRpb25hbCUyMGV4cG9ydCUyMHNoaXBwaW5nfGVufDB8fHx8MTc5MDg3ODA0MXww&ixlib=rb-4.1.0&q=85",

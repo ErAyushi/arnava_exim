@@ -22,7 +22,7 @@ import ProductCard from "@/components/ProductCard";
 import InquiryForm from "@/components/InquiryForm";
 import { Eyebrow, MaskedLine, Reveal } from "@/components/Reveal";
 import { useProducts } from "@/hooks/useProducts";
-import { IMAGES, SITE } from "@/data/site";
+import { IMAGES, SITE, TEAM } from "@/data/site";
 
 const TRUST = [
   { icon: MapPin, label: "India-based Exporter" },
@@ -217,6 +217,39 @@ function Bento() {
             </div>
           </Reveal>
         </div>
+
+        <Reveal delay={0.3}>
+          <div
+            data-testid="home-team-strip"
+            className="mt-10 flex flex-col items-start justify-between gap-6 rounded-2xl border border-slate-200 bg-white p-6 sm:flex-row sm:items-center"
+          >
+            <div className="flex items-center gap-4">
+              <div className="flex -space-x-3">
+                {TEAM.map((m) => (
+                  <img
+                    key={m.name}
+                    src={m.photo}
+                    alt={`${m.name} — ${m.role}`}
+                    loading="lazy"
+                    className="h-14 w-14 rounded-full border-2 border-white object-cover shadow-md"
+                  />
+                ))}
+              </div>
+              <div>
+                <p className="font-display text-base font-bold text-navy">Ayushi Soni & Deep Soni</p>
+                <p className="mt-0.5 text-xs text-slate-500">The people behind Arnava Exim</p>
+              </div>
+            </div>
+            <Link
+              to="/about"
+              data-testid="meet-the-team-link"
+              className="group inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-navy transition-colors hover:text-emerald-600"
+            >
+              Meet the team
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+            </Link>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
