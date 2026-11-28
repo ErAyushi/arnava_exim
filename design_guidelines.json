@@ -54,7 +54,7 @@
       "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]",
       "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#0B192C]",
       "card_h3": "text-xl sm:text-2xl font-semibold text-[#0B192C]",
-      "body_lg": "text-lg text-slate-6xl leading-relaxed",
+      "body_lg": "text-lg text-slate-600 leading-relaxed",
       "body_base": "text-base text-slate-600 leading-relaxed",
       "table_mono": "text-xs font-mono uppercase tracking-widest text-slate-500"
     }
@@ -75,6 +75,11 @@
       "moringa_seed_powder": "https://images.unsplash.com/photo-1650494701391-daceb922ce9d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxtb3JpbmdhJTIwcG93ZGVyfGVufDB8fHx8MTc5MTc4MzIxN3ww&ixlib=rb-4.1.0&q=85",
       "moringa_leaves": "https://images.unsplash.com/photo-1771643033515-0028fd03b708?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHw0fHxtb3JpbmdhJTIwcG93ZGVyfGVufDB8fHx8MTc5MTc4MzIxN3ww&ixlib=rb-4.1.0&q=85",
       "moringa_powder_bowl": "https://images.unsplash.com/photo-1708573106044-2bbefb3d9fc3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwzfHxncmVlbiUyMGhlcmJhbCUyMHBvd2RlciUyMGJvd2wlMjBzcG9vbnxlbnwwfHx8fDE3OTE3ODMyMTZ8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "new_products": {
+      "castor_oil": "https://images.unsplash.com/photo-1790145001749-788a05d5e151?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjYXN0b3IlMjBvaWwlMjBib3R0bGUlMjBzZWVkc3xlbnwwfHx8fDE3OTU4ODY0MTh8MA&ixlib=rb-4.1.0&q=85",
+      "wheat": "https://images.unsplash.com/photo-1643822523240-8e247386e217?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxnb2xkZW4lMjB3aGVhdCUyMGdyYWluJTIwYm93bHxlbnwwfHx8fDE3OTU4ODY0MTh8MA&ixlib=rb-4.1.0&q=85",
+      "organic_psyllium": "https://images.unsplash.com/photo-1610663711502-35f870cfaea2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwzfHxwc3lsbGl1bSUyMGh1c2slMjBib3dsJTIwcG93ZGVyfGVufDB8fHx8MTc5NTg4NjQxOHww&ixlib=rb-4.1.0&q=85"
     },
     "quality_lab_inspection": "https://images.unsplash.com/photo-1551884170-09fb70a3a2ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHw3fHxsYWJvcmF0b3J5JTIwcXVhbGl0eSUyMGluc3BlY3Rpb24lMjByZXNlYXJjaCUyMGZvb2QlMjBwcm9jZXNzaW5nJTIwdGVzdGluZ3xlbnwwfHx8fDE3OTA4NzgwNDh8MA&ixlib=rb-4.1.0&q=85",
     "microscope_testing": "https://images.unsplash.com/photo-1511174511562-5f7f18b874f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxsYWJvcmF0b3J5JTIwcXVhbGl0eSUyMGluc3BlY3Rpb24lMjByZXNlYXJjaCUyMGZvb2QlMjBwcm9jZXNzaW5nJTIwdGVzdGluZ3xlbnwwfHx8fDE3OTA4NzgwNDh8MA&ixlib=rb-4.1.0&q=85",
@@ -112,9 +117,10 @@
         "Sourcing Excellence from Gujarat's agricultural belt"
       ],
       "Products": [
-        "Catalog Grid with Category Filter Tabs (All, Psyllium Husk, Moringa Products)",
+        "Catalog Grid with Category Filter Tabs (All, Psyllium Husk, Moringa Products, Castor Oil, Wheat, Organic Psyllium)",
         "Psyllium Cards: Psyllium Husk, Psyllium Husk Powder, Psyllium Husk 95%, Psyllium Husk 99%, Psyllium Husk Powder 99%",
         "Moringa Cards: Moringa Leaf Powder, Moringa Seed Powder",
+        "New Products: Castor Oil, Golden Wheat, Organic Psyllium Husk",
         "Card Features: Product image, Purity badge, Short description, 'Request Specification' modal trigger, 'Send Inquiry' pre-filled redirect button"
       ],
       "Product Details": [

@@ -251,13 +251,13 @@ def serialize_product(doc: dict) -> dict:
 PRODUCT_SEED = [
     {
         "slug": "psyllium-husk",
-        "name": "Psyllium Husk",
+        "name": "Conventional Psyllium Husk",
         "category": "Psyllium Husk",
         "tier": "Classic Grade",
         "purity": "As per buyer requirement",
         "badge": "Conventional",
         "image": "https://images.unsplash.com/photo-1676619357571-b4f086f81299?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxwc3lsbGl1bSUyMGh1c2slMjBwbGFudCUyMGdyYWluJTIwc2VlZHMlMjBhZ3JpY3VsdHVyYWwlMjB0cmFkZXxlbnwwfHx8fDE3OTA4NzgwNDF8MA&ixlib=rb-4.1.0&q=85",
-        "alt": "Psyllium husk — natural dietary fiber exported from India by Arnava Exim",
+        "alt": "Conventional psyllium husk — natural dietary fiber exported from India by Arnava Exim",
         "short": "Conventional psyllium husk in different purity grades, sourced according to buyer requirements.",
         "description": "Whole psyllium husk derived from the seeds of Plantago ovata, sourced from trusted Indian supply partners. Available in conventional options and different purity grades according to buyer requirements. Suitable for food, nutraceutical and industrial applications where applicable.",
         "points": [
@@ -268,20 +268,20 @@ PRODUCT_SEED = [
         "order": 1,
     },
     {
-        "slug": "psyllium-husk-powder",
-        "name": "Psyllium Husk Powder",
-        "category": "Psyllium Husk Powder",
-        "tier": "Milled Grade",
+        "slug": "organic-psyllium-husk",
+        "name": "Organic Psyllium Husk",
+        "category": "Psyllium Husk",
+        "tier": "Organic Grade",
         "purity": "As per buyer requirement",
-        "badge": "Fine Powder",
-        "image": "https://images.pexels.com/photos/11789292/pexels-photo-11789292.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-        "alt": "Psyllium husk powder — finely milled psyllium supplied by Arnava Exim, India",
-        "short": "Fine psyllium husk powder in different purity and mesh specifications.",
-        "description": "Finely milled psyllium husk powder supplied in different purity and mesh specifications according to buyer requirements. Fine powder options and buyer-specific specifications are available on inquiry.",
+        "badge": "Organic",
+        "image": "https://images.unsplash.com/photo-1610663711502-35f870cfaea2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwzfHxwc3lsbGl1bSUyMGh1c2slMjBib3dsJTIwcG93ZGVyfGVufDB8fHx8MTc5NTg4NjQxOHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Organic psyllium husk — organic psyllium supplier India, Arnava Exim",
+        "short": "Organic psyllium husk options for buyers requiring organic-sourced supply.",
+        "description": "Organic psyllium husk sourced through trusted Indian supply partners for buyers requiring organic-sourced supply. Organic documentation and certification availability is confirmed per supplier and destination, and shared transparently on inquiry.",
         "points": [
-            "Different purity and mesh specifications",
-            "Fine powder options",
-            "Buyer-specific specifications available",
+            "Organic sourcing options as per buyer requirement",
+            "Certification documentation confirmed per supplier and shared on inquiry",
+            "Different purity grades available",
         ],
         "order": 2,
     },
@@ -322,6 +322,24 @@ PRODUCT_SEED = [
         "order": 4,
     },
     {
+        "slug": "psyllium-husk-powder",
+        "name": "Psyllium Husk Powder",
+        "category": "Psyllium Husk Powder",
+        "tier": "Milled Grade",
+        "purity": "As per buyer requirement",
+        "badge": "Fine Powder",
+        "image": "https://images.pexels.com/photos/11789292/pexels-photo-11789292.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Psyllium husk powder — finely milled psyllium supplied by Arnava Exim, India",
+        "short": "Fine psyllium husk powder in different purity and mesh specifications.",
+        "description": "Finely milled psyllium husk powder supplied in different purity and mesh specifications according to buyer requirements. Fine powder options and buyer-specific specifications are available on inquiry.",
+        "points": [
+            "Different purity and mesh specifications",
+            "Fine powder options",
+            "Buyer-specific specifications available",
+        ],
+        "order": 5,
+    },
+    {
         "slug": "psyllium-husk-powder-99",
         "name": "Psyllium Husk Powder 99%",
         "category": "Psyllium Husk Powder",
@@ -337,11 +355,8 @@ PRODUCT_SEED = [
             "Mesh size as per buyer specification",
             "Custom specifications available",
         ],
-        "order": 5,
+        "order": 6,
     },
-]
-
-MORINGA_SEED = [
     {
         "slug": "moringa-leaf-powder",
         "name": "Moringa Leaf Powder",
@@ -358,7 +373,7 @@ MORINGA_SEED = [
             "Bulk and customized packing as per buyer requirement",
             "Documentation coordinated per destination requirements",
         ],
-        "order": 6,
+        "order": 7,
     },
     {
         "slug": "moringa-seed-powder",
@@ -376,16 +391,70 @@ MORINGA_SEED = [
             "Custom specifications available on inquiry",
             "Specification sheet shared before order confirmation",
         ],
-        "order": 7,
+        "order": 8,
+    },
+    {
+        "slug": "castor-oil",
+        "name": "Castor Oil",
+        "category": "Castor Oil",
+        "tier": "Commercial Grade",
+        "purity": "As per buyer requirement",
+        "badge": "Agro Oil",
+        "image": "https://images.unsplash.com/photo-1790145001749-788a05d5e151?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjYXN0b3IlMjBvaWwlMjBib3R0bGUlMjBzZWVkc3xlbnwwfHx8fDE3OTU4ODY0MTh8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Castor oil — castor oil exporter India, Arnava Exim",
+        "short": "Castor oil supplied in commercial grades according to buyer requirements.",
+        "description": "Castor oil sourced from trusted Indian supply partners and supplied in commercial grades according to buyer requirements. Suitable for industrial, cosmetic and pharmaceutical applications where applicable. Specifications, packaging and documentation are confirmed against buyer and destination-country requirements.",
+        "points": [
+            "Commercial grade options",
+            "Bulk and customized packing as per buyer requirement",
+            "Documentation coordinated per destination requirements",
+        ],
+        "order": 9,
+    },
+    {
+        "slug": "wheat",
+        "name": "Wheat",
+        "category": "Wheat",
+        "tier": "Food Grain",
+        "purity": "As per buyer requirement",
+        "badge": "Grain",
+        "image": "https://images.unsplash.com/photo-1643822523240-8e247386e217?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxnb2xkZW4lMjB3aGVhdCUyMGdyYWluJTIwYm93bHxlbnwwfHx8fDE3OTU4ODY0MTh8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Indian wheat grain — wheat exporter India, Arnava Exim",
+        "short": "Quality Indian wheat supplied as per buyer specifications.",
+        "description": "Quality Indian wheat sourced through trusted supply partners and supplied as per buyer specifications. Suitable for milling and food applications where applicable. Quality parameters, packaging and documentation are confirmed against buyer and destination-country requirements.",
+        "points": [
+            "Quality parameters as per buyer specification",
+            "Bulk supply options available",
+            "Documentation coordinated per destination requirements",
+        ],
+        "order": 10,
     },
 ]
 
 CATEGORY_MIGRATION = {
     "psyllium-husk": "Psyllium Husk",
+    "organic-psyllium-husk": "Psyllium Husk",
     "psyllium-husk-95": "Psyllium Husk",
     "psyllium-husk-99": "Psyllium Husk",
     "psyllium-husk-powder": "Psyllium Husk Powder",
     "psyllium-husk-powder-99": "Psyllium Husk Powder",
+    "moringa-leaf-powder": "Moringa Powder",
+    "moringa-seed-powder": "Moringa Powder",
+    "castor-oil": "Castor Oil",
+    "wheat": "Wheat",
+}
+
+ORDER_MIGRATION = {
+    "psyllium-husk": 1,
+    "organic-psyllium-husk": 2,
+    "psyllium-husk-95": 3,
+    "psyllium-husk-99": 4,
+    "psyllium-husk-powder": 5,
+    "psyllium-husk-powder-99": 6,
+    "moringa-leaf-powder": 7,
+    "moringa-seed-powder": 8,
+    "castor-oil": 9,
+    "wheat": 10,
 }
 
 
@@ -394,9 +463,9 @@ async def seed_products() -> None:
     if count > 0:
         return
     now = datetime.now(timezone.utc).isoformat()
-    for p in PRODUCT_SEED + MORINGA_SEED:
+    for p in PRODUCT_SEED:
         await db.products.insert_one({**p, "created_at": now})
-    logger.info("Seeded %d products", len(PRODUCT_SEED) + len(MORINGA_SEED))
+    logger.info("Seeded %d products", len(PRODUCT_SEED))
 
 
 async def migrate_products() -> None:
@@ -405,12 +474,21 @@ async def migrate_products() -> None:
             {"slug": slug, "$or": [{"category": {"$exists": False}}, {"category": ""}]},
             {"$set": {"category": category}},
         )
+    await db.products.update_one(
+        {"slug": "psyllium-husk", "name": "Psyllium Husk"},
+        {"$set": {"name": "Conventional Psyllium Husk"}},
+    )
     now = datetime.now(timezone.utc).isoformat()
-    for p in MORINGA_SEED:
+    for p in PRODUCT_SEED:
         exists = await db.products.find_one({"slug": p["slug"]})
         if not exists:
             await db.products.insert_one({**p, "created_at": now})
             logger.info("Added product: %s", p["slug"])
+        else:
+            update = {"order": ORDER_MIGRATION.get(p["slug"], exists.get("order", 0))}
+            if not exists.get("category"):
+                update["category"] = p["category"]
+            await db.products.update_one({"slug": p["slug"]}, {"$set": update})
 
 
 @api_router.get("/")
@@ -445,7 +523,7 @@ async def refresh(request: Request, response: Response):
             raise HTTPException(status_code=401, detail="Invalid token type")
     except jwt.InvalidTokenError:
         raise HTTPException(status_code=401, detail="Invalid refresh token")
-    user = await db.users.find_one({"_id": ObjectId(payload["sub"])})
+    user = await db.products.find_one({"_id": ObjectId(payload["sub"])})
     if not user:
         raise HTTPException(status_code=401, detail="User not found")
     response.set_cookie(

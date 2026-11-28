@@ -30,13 +30,13 @@ export default function Products() {
   return (
     <>
       <Seo
-        title="Psyllium & Moringa Products | Psyllium Husk, Moringa Powder Exporter India — Arnava Exim"
-        description="Psyllium husk, psyllium husk powder, moringa leaf powder and more — exported from India by Arnava Exim. 95% and 99% purity grades. Specifications as per buyer requirement."
+        title="Products | Psyllium Husk, Moringa Powder, Castor Oil & Wheat Exporter India — Arnava Exim"
+        description="Psyllium husk (conventional & organic), psyllium husk powder, moringa powder, castor oil and wheat exported from India by Arnava Exim. Specifications as per buyer requirement."
       />
       <PageHero
         eyebrow="Products"
         title="The Collection"
-        description="Psyllium husk and moringa products in commercial and high-purity grades — sourced and supplied according to buyer requirements."
+        description="Psyllium husk, moringa powder, castor oil, wheat and more — sourced and supplied according to buyer requirements."
       />
 
       <section className="bg-[#F8FAFC] py-20" data-testid="products-catalogue-section">

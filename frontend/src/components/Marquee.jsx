@@ -1,6 +1,8 @@
 const ITEMS = [
   "Premium Psyllium Husk",
   "Premium Moringa Powder",
+  "Castor Oil Exports",
+  "Quality Indian Wheat",
   "Purity Grades 95% & 99%",
   "B2B Export From India",
   "MSME Registered",

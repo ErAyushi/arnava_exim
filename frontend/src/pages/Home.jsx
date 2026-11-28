@@ -168,7 +168,7 @@ function Bento() {
               <div className="relative p-7">
                 <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-emerald-400">About Arnava Exim</span>
                 <p className="mt-3 max-w-md font-display text-xl font-bold leading-snug text-white">
-                  India-based import-export company connecting quality Indian psyllium and moringa products with international markets.
+                  India-based import-export company connecting quality Indian products with international markets.
                 </p>
                 <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400">
                   Our story <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -250,7 +250,7 @@ function ProductsPreview() {
           <div>
             <Eyebrow>The Collection</Eyebrow>
             <h2 className="mt-4 font-display text-2xl font-bold tracking-tight text-navy sm:text-3xl lg:text-4xl">
-              Psyllium and moringa, specified your way.
+              A multi-product range, specified your way.
             </h2>
           </div>
           <Link
@@ -449,8 +449,8 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Psyllium Husk & Moringa Powder Exporter India | Arnava Exim — Ahmedabad, Gujarat"
-        description="Arnava Exim is an India-based import-export company specializing in psyllium husk and moringa powder products for international B2B buyers. Quality-focused sourcing and professional export support."
+        title="Psyllium Husk, Moringa, Castor Oil & Wheat Exporter India | Arnava Exim"
+        description="Arnava Exim is an India-based import-export company supplying psyllium husk, moringa powder, castor oil, wheat and other Indian products to international B2B buyers. Quality-focused sourcing and professional export support."
       />
       <Hero />
       <Marquee />

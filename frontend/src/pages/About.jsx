@@ -27,12 +27,12 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Us | Arnava Exim — Psyllium Husk & Moringa Powder Exporter, Ahmedabad India"
-        description="Arnava Exim is an India-based import-export company from Ahmedabad, Gujarat, specializing in psyllium husk and moringa powder products for international B2B buyers. IEC PLHPS3426M, MSME Registered."
+        title="About Us | Arnava Exim — Agro Products Exporter, Ahmedabad India"
+        description="Arnava Exim is an India-based import-export company from Ahmedabad, Gujarat, supplying psyllium husk, moringa powder, castor oil, wheat and other Indian products to international B2B buyers. IEC PLHPS3426M, MSME Registered."
       />
       <PageHero
         eyebrow="About Us"
-        title="An India-based export partner for psyllium and moringa."
+        title="An India-based export partner for quality agro products."
         description="Arnava Exim connects quality Indian products with international markets — with a focus on professional sourcing, documentation and dependable trade support."
         image={IMAGES.port}
       />
@@ -48,9 +48,10 @@ export default function About() {
               <p>
                 Arnava Exim is an India-based import-export company focused on
                 connecting quality Indian products with international markets. We
-                specialize in psyllium husk and moringa powder products and work
-                with trusted sourcing partners to serve B2B buyers according to
-                their product and documentation requirements.
+                supply agricultural and natural products — including psyllium
+                husk, moringa powder, castor oil and wheat — and work with
+                trusted sourcing partners to serve B2B buyers according to their
+                product and documentation requirements.
               </p>
               <p>
                 Based in Ahmedabad, Gujarat — at the heart of India's psyllium
