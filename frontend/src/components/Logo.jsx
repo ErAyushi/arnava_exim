@@ -11,14 +11,18 @@ export const LogoMark = ({ light = false, className = "h-9 w-9" }) => (
 );
 
 export const Logo = ({ light = false }) => (
-  <span className="flex items-center gap-2.5" data-testid="brand-logo">
+  <span className="flex items-center gap-3" data-testid="brand-logo">
     <img
       src={LOGO_URL}
       alt="Arnava Exim logo"
       data-testid="header-logo-img"
-      className={`h-12 w-12 shrink-0 object-cover ${light ? "rounded-full bg-white" : ""}`}
+      className={
+        light
+          ? "h-12 w-12 shrink-0 rounded-full bg-white object-cover"
+          : "h-10 w-10 shrink-0 object-contain"
+      }
     />
-    <span className="flex flex-col leading-none">
+    <span className="flex flex-col justify-center leading-none">
       <span
         className={`font-display text-sm font-extrabold tracking-[0.18em] ${
           light ? "text-white" : "text-navy"
@@ -26,7 +30,7 @@ export const Logo = ({ light = false }) => (
       >
         ARNAVA
       </span>
-      <span className="font-mono text-[10px] tracking-[0.42em] text-emerald-500">
+      <span className="mt-1 font-mono text-[10px] tracking-[0.42em] text-emerald-500">
         EXIM
       </span>
     </span>
