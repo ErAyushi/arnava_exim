@@ -65,7 +65,7 @@ export default function InquiryForm({
       toast.success(data.message || "Inquiry sent. We will get back to you shortly.");
       setForm({ ...EMPTY });
     } catch (err) {
-      toast.error("Could not send right now. Please email us at Sales@arnavaexim.com.");
+      toast.error("Could not send right now. Please email us at sales@arnavaexim.com.");
     } finally {
       setSending(false);
     }

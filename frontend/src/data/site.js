@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Arnava Exim",
   tagline: "Connecting Quality Products with Global Markets",
-  email: "Sales@arnavaexim.com",
+  email: "sales@arnavaexim.com",
   website: "www.arnavaexim.com",
   websiteUrl: "https://www.arnavaexim.com",
   location: "Ahmedabad, Gujarat, India",

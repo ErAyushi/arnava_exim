@@ -9,7 +9,7 @@ Build a modern, professional, premium B2B import-export company website for **Ar
 - **Business**: Import & Export / International Trading
 - **Primary Product**: Psyllium Husk and Psyllium Husk Products
 - **Website**: www.arnavaexim.com
-- **Email**: Sales@arnavaexim.com
+- **Email**: sales@arnavaexim.com
 - **WhatsApp**: Ayushi Soni +91 87805 51268 · Deep Soni +91 94275 16579
 - **IEC**: PLHPS3426M
 - **MSME**: Registered with MSME

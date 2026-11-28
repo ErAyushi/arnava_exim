@@ -24,7 +24,7 @@ export default function Contact() {
     <>
       <Seo
         title="Contact | Send a B2B Inquiry — Arnava Exim, Ahmedabad India"
-        description="Contact Arnava Exim for psyllium husk and moringa powder export inquiries. Email Sales@arnavaexim.com or send a B2B inquiry with your product, purity, quantity and destination port requirements."
+        description="Contact Arnava Exim for psyllium husk and moringa powder export inquiries. Email sales@arnavaexim.com or send a B2B inquiry with your product, purity, quantity and destination port requirements."
       />
       <PageHero
         eyebrow="Contact"
